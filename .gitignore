@@ -1,0 +1,46 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Generated images
+generated/*.png
+generated/*.jpg
+generated/*.jpeg
+generated/*.gif
+generated/*.svg
+
+# Keep generated folder but ignore contents
+!generated/.gitkeep
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
